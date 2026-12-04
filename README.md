@@ -169,9 +169,6 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=SherryAdams8
 
 </div>
 
-
-
-
 #### 🖇️ Let's Connect!
 
 [![Email Badge](https://img.shields.io/badge/-sherryadams881%40gmail.com-3B4252?style=flat&logo=gmail&logoColor=BF616A)](mailto:sherryadams881@gmail.com)
